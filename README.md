@@ -1,6 +1,6 @@
 ## Hi there 👋
 
-<# Hi there, I'm Ruqiya 👋
+ I'm Ruqiya 👋
 
 ### 🎓 Third-Year Computer Science Student | Aspiring Frontend Developer
 
